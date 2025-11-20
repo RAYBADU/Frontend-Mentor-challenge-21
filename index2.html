@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link href="./dist/output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Multi-step form</title>
+  </head>
+  <body class="bg-blue-50 grid place-items-center min-h-screen font-[ubuntu]">
+    <!-- CARD -->
+    <div
+      class="bg-white w-[800px] h-[500px] shadow-lg rounded-lg px-5 py-4 flex space-x-10 max-md:block max-md:h-auto max-md:w-[400px] max-md:space-y-5 max-md:py-18"
+    >
+      <!-- LEFT DIV -->
+      <div
+        class="bg-[url('/assets/images/bg-sidebar-desktop.svg')] max-md:bg-[url('/assets/images/bg-sidebar-mobile.svg')] bg-center bg-cover w-[220px] h-full rounded-lg py-10 space-y-5 flex flex-col items-start max-md:flex-row pl-6 max-md:w-full max-md:justify-center"
+      >
+        <div class="flex items-center max-md:justify-center space-x-3">
+          <div
+            class="size-6 rounded-full border text-center text-white border-white text-sm leading-6"
+          >
+            1
+          </div>
+          <div>
+            <p class="text-gray-400 text-xs max-md:hidden">STEP 1</p>
+            <p class="text-white font-semibold text-sm max-md:hidden">
+              YOUR INFO
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center space-x-3">
+          <div
+            class="size-6 rounded-full border border-white bg-blue-100 text-center text-sm leading-6 font-semibold"
+          >
+            2
+          </div>
+          <div>
+            <p class="text-gray-400 text-xs max-md:hidden">STEP 2</p>
+            <p class="text-white font-semibold text-sm max-md:hidden">
+              SELECT PLAN
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center space-x-3">
+          <div
+            class="size-6 rounded-full border border-white text-white text-center text-sm leading-6"
+          >
+            3
+          </div>
+          <div>
+            <p class="text-gray-400 text-xs max-md:hidden">STEP 3</p>
+            <p class="text-white font-semibold text-sm max-md:hidden">
+              ADD-ONS
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center space-x-3">
+          <div
+            class="size-6 rounded-full border border-white text-white text-center text-sm leading-6"
+          >
+            4
+          </div>
+          <div>
+            <p class="text-gray-400 text-xs max-md:hidden">STEP 4</p>
+            <p class="text-white font-semibold text-sm max-md:hidden">
+              SUMMARY
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- RIGHT SIDED DIV -->
+      <div class="bg-white w-[70%] relative max-md:mx-auto max-md:w-[80%] py-5">
+        <h1
+          class="text-3xl max-md:text-xl font-semibold text-[hsl(213,96%,18%)]"
+        >
+          Select your plan
+        </h1>
+        <p class="text-gray-400">
+          You have the option of monthly or yearly building
+        </p>
+        <!-- flexbox -->
+        <div
+          class="flex justify-center max-md:block max-md:space-y-5 space-x-2 mt-5"
+        >
+          <div
+            class="w-[220px] h-auto py-5 px-5 border border-gray-400 rounded-lg cursor-pointer hover:border-blue-900 max-md:mx-auto"
+          >
+            <img src="./assets/images/icon-arcade.svg" alt="" class="mx-auto" />
+            <p class="mt-5 font-semibold">Arcade</p>
+            <p class="text-gray-400 d-month">$9/mo</p>
+            <p class="text-gray-400 hidden d-year">$90/yr</p>
+            <p class="text-blue-600 font-light hidden d-year">2 months free</p>
+          </div>
+          <div
+            class="w-[220px] h-auto py-5 px-5 border rounded-lg border-gray-400 cursor-pointer hover:border-blue-900 max-md:mx-auto"
+          >
+            <img
+              src="./assets/images/icon-advanced.svg"
+              alt=""
+              class="mx-auto"
+            />
+            <p class="mt-5 font-semibold">Advanced</p>
+            <p class="text-gray-400 d-month">$12/mo</p>
+            <p class="text-gray-400 hidden d-year">$120/yr</p>
+            <p class="text-blue-600 font-light hidden d-year">2 months free</p>
+          </div>
+          <div
+            class="w-[220px] h-auto py-5 px-5 border border-gray-400 rounded-lg cursor-pointer hover:border-blue-900 max-md:mx-auto"
+          >
+            <img src="./assets/images/icon-pro.svg" alt="" class="mx-auto" />
+            <p class="mt-5 font-semibold">Pro</p>
+            <p class="text-gray-400 d-month">$15/mo</p>
+            <p class="text-gray-400 hidden d-year">$150/yr</p>
+            <p class="text-blue-600 font-light hidden d-year">2 months free</p>
+          </div>
+        </div>
+        <!-- Toggle -->
+        <div
+          class="bg-blue-50 w-full h-10 mt-5 flex justify-center space-x-5 items-center rounded-md"
+        >
+          <p id="monthly-text">Monthly</p>
+          <div
+            class="w-[100px] h-10 p-4 py-2 rounded-full bg-gray-900 cursor-pointer transform transition-all duration-900 relative"
+            id="toggle"
+          >
+            <div
+              class="size-5 rounded-full bg-white py-2 transform transition-all duration-900 right-0"
+              id="white-knob"
+            ></div>
+          </div>
+          <p class="text-gray-400" id="yearly-text">Yearly</p>
+        </div>
+
+        <!-- button -->
+        <div class="absolute bottom-0 left-0 max-md:-bottom-10">
+          <a href="index.html" class="go-back-link">Go back</a>
+        </div>
+        <div
+          class="absolute bottom-0 right-25 max-md:-bottom-14 max-md:right-0 max-md:text-sm"
+        >
+          <button
+            class="bg-[hsl(213,96%,18%)] text-white px-4 py-2 rounded-md cursor-pointer hover:bg-blue-900 transition-all duration-400"
+            id="next-btn"
+          >
+            Next Step
+          </button>
+        </div>
+      </div>
+    </div>
+    <!--END OF CARD -->
+    <script>
+      const toggle = document.getElementById("toggle");
+      const whiteKnob = document.getElementById("white-knob");
+      const yearlyText = document.getElementById("yearly-text");
+      const monthlyText = document.getElementById("monthly-text");
+      const nextBtn = document.getElementById("next-btn");
+      const dollarPerMonth = document.querySelectorAll(".d-month");
+      const dollarPerYear = document.querySelectorAll(".d-year");
+
+      toggle.addEventListener("click", () => {
+        whiteKnob.classList.toggle("absolute");
+
+        if (whiteKnob.classList.contains("absolute")) {
+          yearlyText.style.color = "black";
+          monthlyText.style.color = "gray";
+
+          dollarPerMonth.forEach((p) => p.classList.add("hidden"));
+          dollarPerYear.forEach((p) => p.classList.remove("hidden"));
+        } else {
+          yearlyText.style.color = "gray";
+          monthlyText.style.color = "black";
+
+          dollarPerMonth.forEach((p) => p.classList.remove("hidden"));
+          dollarPerYear.forEach((p) => p.classList.add("hidden"));
+        }
+      });
+
+      // Go back link
+      const goBackLink = document.getElementById("go-back-link");
+      // next button
+      const nextButton = document.getElementById("next-btn");
+      nextButton.addEventListener("click", () => {
+        location.href = "index3.html";
+      });
+    </script>
+  </body>
+</html>
